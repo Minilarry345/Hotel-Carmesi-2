@@ -1,0 +1,8 @@
+{
+  "name": "Hotel Carmesí 2",
+  "description": "Juego de terror en primera persona ambientado en un hotel abandonado con iluminación realista, pasadizos secretos, llaves ocultas y entidades carmesí.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
